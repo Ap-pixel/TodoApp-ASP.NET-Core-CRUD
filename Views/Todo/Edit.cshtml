@@ -1,0 +1,31 @@
+﻿@model TodoApp.Models.TodoItem
+
+<h1>Aufgabe bearbeiten</h1>
+
+<form asp-action="Edit">
+
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="IsCompleted" />
+    <input type="hidden" asp-for="CreatedDate" />
+
+    <div class="mb-3">
+
+        <label asp-for="Title"
+               class="form-label">
+        </label>
+
+        <input asp-for="Title"
+               class="form-control" />
+
+        <span asp-validation-for="Title"
+              class="text-danger">
+        </span>
+
+    </div>
+
+    <button type="submit"
+            class="btn btn-primary">
+        Speichern
+    </button>
+
+</form>
